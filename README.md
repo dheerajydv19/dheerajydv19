@@ -3,15 +3,13 @@
 
 - 🔭 I’m currently building a company to revolutionize the Open-Source Intelligence Industry, [@OSINTVerse](https://github.com/osintverse). 
 
-- 🌱 I’m currently learning **Python, Scripting and Penetration Testing.**
+- 🌱 Try [SearchIn, the best OSINT platform for investigations](https://osintverse.com/searchin/)
 
-- 👯 I’m looking to collaborate on projects related to Automation.
+- 👯 Want to read best articles and blogs in OSINT. Checkout [OSINTVerse Hub](https://hub.osintverse.com/)
 
 - 👨‍💻 All of my projects are available at [https://github.com/dheerajydv19](https://github.com/dheerajydv19)
 
 - 📝 I regularly write articles on [https://hacklido.com/u/dheerajydv19](https://hacklido.com/u/dheerajydv19)
-
-- I write a weekly community newsletter for OSINTers on [https://osintupdates.com/](https://osintupdates.com/)
 
 - 💬 Ask me about **Ethical hacking, SEO, OSINT.**
 
