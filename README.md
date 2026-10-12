@@ -5,6 +5,8 @@
 
 - 🌱 Try [SearchIn, the best OSINT platform for investigations](https://osintverse.com/searchin/)
 
+- 🛠️ [OTinstaller](https://github.com/OSINTVerseHQ/OTinstaller) installs, runs, and updates open-source OSINT command-line tools on Linux. `pipx install otinstaller`
+
 - 👯 Want to read best articles and blogs in OSINT. Checkout [OSINTVerse Hub](https://hub.osintverse.com/)
 
 - 👨‍💻 All of my projects are available at [https://github.com/dheerajydv19](https://github.com/dheerajydv19)
