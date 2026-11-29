@@ -11,6 +11,10 @@
 
 - ✍️ [OSINT Blogs](https://osintblogs.com), hands-on OSINT guides and investigation walkthroughs written by practitioners
 
+- 📰 [OSINT Updates](https://osintupdates.com), a free newsletter covering OSINT news, tools and resources
+
+- 🎤 [OSINTCon](https://osintconference.com), a free virtual OSINT conference, with recordings and slides from past editions
+
 - 👯 Want to read best articles and blogs in OSINT. Checkout [OSINTVerse Hub](https://hub.osintverse.com/)
 
 - 👨‍💻 All of my projects are available at [https://github.com/dheerajydv19](https://github.com/dheerajydv19)
